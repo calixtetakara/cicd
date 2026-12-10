@@ -18,10 +18,12 @@ module.exports = {
     ],
   },
   devServer: {
+    allowedHosts: "all",
+    host: "0.0.0.0",
     static: {
       directory: path.resolve(__dirname, "./dist"),
     },
-    open: true,
+    open: false,
     hot: true,
     port: 9000,
   },
