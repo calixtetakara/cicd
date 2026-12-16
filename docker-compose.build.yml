@@ -29,4 +29,3 @@ services:
       - 9000:9000
     healthcheck:
       test: curl --fail http://localhost:9000 -o /dev/null || exit 1
-
